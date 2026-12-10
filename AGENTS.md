@@ -11,4 +11,5 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 # Pedidos Sistemas
 
 - Para desplegar en un VPS, seguí [docs/deploy-con-ia.md](docs/deploy-con-ia.md) al pie de la letra, incluidas sus reglas (nunca borrar volúmenes de Docker ni cambiar `POSTGRES_PASSWORD` de una instalación existente).
+- Para mudar una instalación que ya tiene datos a otro VPS, seguí [scripts/migracion/LEEME.md](scripts/migracion/LEEME.md). El paquete que genera tiene contraseñas y la base: se guarda fuera del repo y nunca se commitea.
 - Cómo se guardan los datos: [docs/datos.md](docs/datos.md). Si cambiás `src/db/schema.ts`, generá la migración con `npm run db:generate` y actualizá ese documento.
